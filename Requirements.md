@@ -1,4 +1,4 @@
-# FleetFlow – Step 1: Problem Framing
+# FleetFlow 
 
 ## 1. Project Overview
 
@@ -187,64 +187,7 @@ These rules will later be implemented through C# validation, database constraint
 
 ---
 
-## 8. Data Structure Selection
-
-Appropriate data structures will be selected based on the operations performed by FleetFlow.
-
-| Data Structure | Application | Reason |
-|---|---|---|
-| Array | Fixed-size sample data | Stores a collection of elements. |
-| List | Vehicle and rental collections | Supports dynamic collections. |
-| Dictionary | Vehicle lookup by ID | Provides fast average key-based lookup. |
-| HashSet | Duplicate plate number detection | Prevents duplicate elements. |
-| Stack | Recent rental history exercise | Demonstrates LIFO operations. |
-| Queue | Rental request processing exercise | Demonstrates FIFO operations. |
-| Binary Search Tree | Vehicle category search exercise | Demonstrates hierarchical searching. |
-| Graph | Branch relationship exercise | Represents connected locations or resources. |
-
-Note: Some structures are included for training and algorithm practice. The SQL Server database remains the primary persistent storage mechanism.
-
----
-
-## 9. Algorithm Selection
-
-Algorithms will be selected according to the requirements of the application.
-
-| Algorithm / Technique | Application |
-|---|---|
-| Linear Search | Search vehicles in an unsorted collection. |
-| Binary Search | Search vehicles in a sorted collection. |
-| Bubble Sort | Understand basic sorting operations. |
-| Insertion Sort | Sort small collections. |
-| Selection Sort | Practise sorting and selection. |
-| Merge Sort | Practise divide-and-conquer sorting. |
-| Quick Sort | Practise efficient sorting. |
-| Hashing | Detect duplicate registration numbers. |
-| Greedy Algorithm | Explore vehicle allocation strategies. |
-| BFS | Traverse a branch relationship graph. |
-| DFS | Explore connected branches or resources. |
-| Two Pointer | Practise processing sorted collections. |
-| Sliding Window | Analyse consecutive rental periods. |
-| Dynamic Programming | Practise optimisation problems using suitable examples. |
-
-### Complexity Analysis
-
-We will analyse the time and space complexity of important operations.
-
-| Operation | Approach | Time Complexity |
-|---|---|---|
-| Vehicle Search | Linear Search | O(n) |
-| Vehicle Search | Binary Search | O(log n) |
-| Vehicle Lookup | Dictionary | O(1) average |
-| Duplicate Detection | HashSet | O(1) average per lookup |
-| Sorting | Merge Sort | O(n log n) |
-| Sorting | Bubble Sort | O(n²) |
-
-Complexity values represent typical algorithmic performance, not guaranteed execution times.
-
----
-
-## 10. Project Scope
+## 8. Project Scope
 
 ### Included in the Project
 
@@ -260,18 +203,9 @@ Complexity values represent typical algorithmic performance, not guaranteed exec
 - Unit testing.
 - Concurrent operations.
 
-### Excluded from the Project
-
-- Web application.
-- REST API.
-- Graphical user interface.
-- Online payment gateway.
-
-The application will operate through a menu-driven console interface.
-
 ---
 
-## 11. Development Approach
+## 9. Development Approach
 
 The project will follow four sprints.
 
@@ -283,40 +217,3 @@ The project will follow four sprints.
 | Sprint 4 | Days 9–12 | ADO.NET, unit testing and integration. |
 
 ---
-
-## 12. Step 1 Completion Checklist
-
-- [ ] Understand the FleetFlow business problem.
-- [ ] Identify all six database entities.
-- [ ] Understand the entity relationships.
-- [ ] Identify functional requirements.
-- [ ] Identify business rules.
-- [ ] Understand suitable data structures.
-- [ ] Understand basic algorithm choices and Big-O.
-- [ ] Document the problem statement.
-
----
-
-## 13. Next Step
-
-**Step 2 – Project Setup and Agile Planning**
-
-The next phase will cover:
-
-- Git and GitLab repository setup.
-- Project folder structure.
-- Agile and Scrum concepts.
-- Product backlog.
-- Epics and user stories.
-- INVEST criteria.
-- Given/When/Then acceptance criteria.
-- Definition of Ready and Definition of Done.
-- Story points and sprint planning.
-
-After completing project setup and Agile planning, we will proceed to SQL Server database design.
-
----
-
-**Project:** FleetFlow – Vehicle Rental and Logistics Management System  
-**Phase:** Step 1 – Problem Framing  
-**Status:** Problem analysis and initial design documented.

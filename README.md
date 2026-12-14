@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 ﻿# FleetFlow – Vehicle Rental and Logistics Management System
+=======
+# FleetFlow – Vehicle Rental and Logistics Management System
+>>>>>>> origin/master
 
 ## 1. Project Overview
 
@@ -241,6 +245,7 @@ FleetFlow/
 │
 ├── DAO/
 │   ├── Interfaces/
+<<<<<<< HEAD
 |   |   ├── IVehicleRepository.cs
 |   |   ├── IBranchRepository.cs
 |   |   ├── ICustomerRepository.cs
@@ -285,11 +290,24 @@ FleetFlow/
 ├── Util/
 │   ├── DBConnection.cs
 │   └── PropertyUtil.cs
+=======
+│   ├── RepositoryInterfaces/
+│   ├── Repositories/
+│   └── Services/
+│
+├── Exceptions/
+│
+├── Util/
+>>>>>>> origin/master
 │
 ├── Reports/
 │   └── ReportGenerator.cs
 │
+<<<<<<< HEAD
 ├── Modules/
+=======
+├── Main/
+>>>>>>> origin/master
 │   ├── MainModule.cs
 │   ├── VehicleModule.cs
 │   ├── BranchModule.cs
@@ -297,9 +315,13 @@ FleetFlow/
 │   ├── RentalModule.cs
 │   ├── MaintenanceModule.cs
 │   ├── InvoiceModule.cs
+<<<<<<< HEAD
 │   ├── ReportModule.cs
 |   ├── ConcurrencyModule.cs
 |   └── DomainOperationsModule.cs
+=======
+│   └── ReportModule.cs
+>>>>>>> origin/master
 │
 ├── Database/
 │   └── FleetFlowDB.sql
@@ -490,4 +512,8 @@ FleetFlow demonstrates the development of a layered, database-driven vehicle ren
 
 The project brings together object-oriented programming, SQL Server database integration, repository and service layers, exception handling, reporting, and NUnit-based unit testing.
 
+<<<<<<< HEAD
 It provides a practical implementation of vehicle rental and logistics management operations with business validations and automated testing.
+=======
+It provides a practical implementation of vehicle rental and logistics management operations with business validations and automated testing.
+>>>>>>> origin/master
