@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-﻿# FleetFlow – Vehicle Rental and Logistics Management System
-=======
 # FleetFlow – Vehicle Rental and Logistics Management System
->>>>>>> origin/master
 
 ## 1. Project Overview
 
@@ -169,7 +165,7 @@ Car and Van inherit from Vehicle and implement their own daily rate calculations
 
 ## 6. Database Design
 
-**Database Name:** `FleetFlowDB`
+**Database Name:** `FleetFlow`
 
 **Database:** Microsoft SQL Server
 
@@ -245,7 +241,6 @@ FleetFlow/
 │
 ├── DAO/
 │   ├── Interfaces/
-<<<<<<< HEAD
 |   |   ├── IVehicleRepository.cs
 |   |   ├── IBranchRepository.cs
 |   |   ├── ICustomerRepository.cs
@@ -272,7 +267,7 @@ FleetFlow/
 ├── Services/
 |   ├── Implementations/
 |   |   ├── BranchService.cs
-|	|   ├── CustomerService.cs
+|	  |   ├── CustomerService.cs
 |   |   ├── InvoiceService.cs
 |   |   ├── MaintenanceService.cs
 |   |   ├── RentalService.cs
@@ -290,24 +285,11 @@ FleetFlow/
 ├── Util/
 │   ├── DBConnection.cs
 │   └── PropertyUtil.cs
-=======
-│   ├── RepositoryInterfaces/
-│   ├── Repositories/
-│   └── Services/
-│
-├── Exceptions/
-│
-├── Util/
->>>>>>> origin/master
 │
 ├── Reports/
 │   └── ReportGenerator.cs
 │
-<<<<<<< HEAD
 ├── Modules/
-=======
-├── Main/
->>>>>>> origin/master
 │   ├── MainModule.cs
 │   ├── VehicleModule.cs
 │   ├── BranchModule.cs
@@ -315,13 +297,9 @@ FleetFlow/
 │   ├── RentalModule.cs
 │   ├── MaintenanceModule.cs
 │   ├── InvoiceModule.cs
-<<<<<<< HEAD
 │   ├── ReportModule.cs
 |   ├── ConcurrencyModule.cs
 |   └── DomainOperationsModule.cs
-=======
-│   └── ReportModule.cs
->>>>>>> origin/master
 │
 ├── Database/
 │   └── FleetFlowDB.sql
@@ -369,9 +347,9 @@ cd FleetFlow
 
 1. Open SQL Server Management Studio.
 2. Connect to your SQL Server instance.
-3. Open the `FleetFlowDB.sql` database script.
+3. Open the `SQLQuery1.sql` database script.
 4. Execute the script.
-5. Verify that the `FleetFlowDB` database and its tables have been created.
+5. Verify that the `FleetFlow` database and its tables have been created.
 
 ### Step 3: Configure Database Connection
 
@@ -381,7 +359,7 @@ Example configuration:
 
 ```properties
 hostname=localhost
-database=FleetFlowDB
+database=FleetFlow
 username=your_username
 password=your_password
 port=1433
@@ -511,9 +489,3 @@ Do not commit passwords, database credentials or other sensitive configuration v
 FleetFlow demonstrates the development of a layered, database-driven vehicle rental management application using C# and .NET.
 
 The project brings together object-oriented programming, SQL Server database integration, repository and service layers, exception handling, reporting, and NUnit-based unit testing.
-
-<<<<<<< HEAD
-It provides a practical implementation of vehicle rental and logistics management operations with business validations and automated testing.
-=======
-It provides a practical implementation of vehicle rental and logistics management operations with business validations and automated testing.
->>>>>>> origin/master
