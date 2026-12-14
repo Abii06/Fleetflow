@@ -241,18 +241,55 @@ FleetFlow/
 │
 ├── DAO/
 │   ├── Interfaces/
-│   ├── RepositoryInterfaces/
-│   ├── Repositories/
-│   └── Services/
+|   |   ├── IVehicleRepository.cs
+|   |   ├── IBranchRepository.cs
+|   |   ├── ICustomerRepository.cs
+|   |   ├── IRentalRepository.cs
+|   |   ├── IMaintenanceRepository.cs
+|   |   └── IInvoiceRepository.cs
+│   └── Implementations/
+|       ├── VehicleRepository.cs
+|       ├── BranchRepository.cs
+|       ├── CustomerRepository.cs
+|       ├── RentalRepository.cs
+|       ├── MaintenanceRepository.cs
+|       └── InvoiceRepository.cs
 │
 ├── Exceptions/
+|   ├── VehicleNotFoundException.cs
+|   ├── VehicleUnavailableException.cs
+|   ├── InvalidRentalPeriodException.cs
+|   ├── OverdueRentalException.cs
+|   ├── InvalidLicenseException.cs
+|   ├── MaintenanceOverdueException.cs
+|   └── BranchTransferException.cs
 │
+├── Services/
+|   ├── Implementations/
+|   |   ├── BranchService.cs
+|	|   ├── CustomerService.cs
+|   |   ├── InvoiceService.cs
+|   |   ├── MaintenanceService.cs
+|   |   ├── RentalService.cs
+|   |   ├── ReportService.cs
+|   |   └──FleetConcurrencyService.cs
+|   └── Interfaces/
+|       ├── IBranchService.cs
+|       ├── ICustomerService.cs
+|       ├── IInvoiceService.cs
+|       ├── IMaintenanceService.cs
+|       ├── IRentalService.cs
+|       ├── IReportService.cs
+|       └── IFleetConcurrencyService.cs
+|
 ├── Util/
+│   ├── DBConnection.cs
+│   └── PropertyUtil.cs
 │
 ├── Reports/
 │   └── ReportGenerator.cs
 │
-├── Main/
+├── Modules/
 │   ├── MainModule.cs
 │   ├── VehicleModule.cs
 │   ├── BranchModule.cs
@@ -260,7 +297,9 @@ FleetFlow/
 │   ├── RentalModule.cs
 │   ├── MaintenanceModule.cs
 │   ├── InvoiceModule.cs
-│   └── ReportModule.cs
+│   ├── ReportModule.cs
+|   ├── ConcurrencyModule.cs
+|   └── DomainOperationsModule.cs
 │
 ├── Database/
 │   └── FleetFlowDB.sql
