@@ -1,0 +1,13 @@
+﻿# Visual Studio temporary files
+.vs/
+
+# Build output
+bin/
+obj/
+
+# Test results
+TestResults/
+
+# User-specific files
+*.user
+*.suo

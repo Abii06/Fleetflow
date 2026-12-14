@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ConsoleApp",
+    "\\ConsoleApp\\Dao",
+    "\\ConsoleApp\\Dao\\Interfaces",
+    "\\ConsoleApp\\Dao\\Services",
+    "\\ConsoleApp\\Entities",
+    "\\ConsoleApp\\Exceptions",
+    "\\ConsoleApp\\Reports"
+  ],
+  "SelectedNode": "\\ConsoleApp\\Exceptions\\BranchTransferException.cs",
+  "PreviewInSolutionExplorer": false
+}

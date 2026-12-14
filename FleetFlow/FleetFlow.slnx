@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../FleetFlow.Tests/FleetFlow.Tests.csproj" Id="3f766ff7-2f94-46f6-86e0-51b0bf8b3dd0" />
+  <Project Path="FleetFlow.csproj" />
+</Solution>
