@@ -1,13 +1,45 @@
-﻿# Visual Studio temporary files
+
+# Visual Studio
 .vs/
-
-# Build output
-bin/
-obj/
-
-# Test results
-TestResults/
-
-# User-specific files
-*.user
+**/.vs/
 *.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsidx
+
+# .NET build files
+**/bin/
+**/obj/
+
+# Test results and coverage
+**/TestResults/
+**/CoverageReport/
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+
+# Node.js
+**/node_modules/
+
+# Python
+**/__pycache__/
+**/.venv/
+**/venv/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/settings.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE files
+.idea/
+.vscode/

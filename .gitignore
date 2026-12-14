@@ -1,0 +1,36 @@
+﻿# Visual Studio
+.vs/
+**/.vs/
+*.suo
+*.user
+*.vsidx
+
+# .NET build files
+**/bin/
+**/obj/
+
+# Test results
+**/TestResults/
+**/CoverageReport/
+
+# Node.js
+**/node_modules/
+
+# Python
+**/__pycache__/
+**/.venv/
+**/venv/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/settings.properties
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE files
+.idea/
